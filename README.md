@@ -21,11 +21,17 @@ One compromised supplier PDF can cost **$25,000+** in an irreversible wire. Veri
 ```bash
 git clone https://github.com/Stayfinmatch/supplier-iban-vies-ofac-firewall.git
 cd supplier-iban-vies-ofac-firewall
+```
 
-# Free guest preview (no API key needed)
+Free guest preview (no API key needed):
+
+```bash
 python3 verify_invoice.py --supplier "Siemens Aktiengesellschaft" --iban DE89370400440532013000 --country DE
+```
 
-# Paid mode (1,500-7,500 checks/mo via Whop key)
+Paid mode (1,500-7,500 checks/mo via Whop key):
+
+```bash
 export SKDATALABS_API_KEY="YOUR_WHOP_KEY"
 python3 verify_invoice.py --supplier "Siemens Aktiengesellschaft" --iban DE89370400440532013000 --country DE --vat DE129274202
 ```
